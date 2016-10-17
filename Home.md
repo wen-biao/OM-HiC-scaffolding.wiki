@@ -12,6 +12,15 @@ PBcR assembly: PBcR -maxCoverage 40 -l alpina -s pacbio.spec -pbCNS -fastq Aalpi
 
 **step4**: map illumina reads to the assemblies and do further correction 
 
+## Optical map de novo assembly
+
+## Misassembly-corrected hybrid assembly by optical consensus maps(CMAPs)
+Step1: align CMAPs to sequence assemblies with stringent and loose initial alignment p-value, respectively
+
+Step2: find conflicting alignments
+
+Step3: 
+
 
 
 
